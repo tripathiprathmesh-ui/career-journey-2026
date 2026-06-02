@@ -9,3 +9,5 @@ Learned:
 -Max
 -Min
 -Average
+Completed GitHub setup.
+Created LinkedIn profile.
