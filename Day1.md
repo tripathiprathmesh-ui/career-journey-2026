@@ -10,5 +10,5 @@ Learned:
 -Min
 -Average
 
-\nCompleted GitHub setup.
+-Completed GitHub setup.
 -Created LinkedIn profile.
